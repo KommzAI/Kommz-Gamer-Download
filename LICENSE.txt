@@ -1,0 +1,17 @@
+Kommz Gamer - distribution notice
+
+This repository is for distribution purposes only. It contains the README,
+the quick-start guide and links to the release installers.
+
+The Kommz Gamer application (the installers published under "Releases") is
+proprietary software, Copyright (c) Kommz. All rights reserved.
+Use of the application is subject to the terms presented at installation and
+on https://kommz.fr.
+
+Earlier versions published under the GNU Affero General Public License v3
+(AGPLv3) remain available to those who received them under that licence.
+This notice does not change the terms under which those versions were
+distributed.
+
+Third-party components bundled with the application remain under their
+own licences.
